@@ -55,7 +55,7 @@ PAGES = [
     {"slug": "about-us", "file": "about-us", "nav": "About Us",
      "title": "About Us - Two Farm Cottages",
      "h1": "About Us",
-     "desc": "Meet Janet and Mike Wright, B&B hosts in Amberley since 2002, plus Connie the Great Dane and Mack and Mabel the cats.",
+     "desc": "Meet Janet and Mike Wright, B&B hosts in Amberley since 2002, who have been welcoming guests for over 30 years.",
      "image": f"{UP}/2011/06/Janet-mike-150x150.jpg"},
     {"slug": "sample-menu", "file": "sample-menu", "nav": "Breakfast Menu",
      "title": "Sample Menu - Two Farm Cottages",
@@ -78,9 +78,9 @@ PAGES = [
      "desc": "Amberley, the 'Pearl of Sussex': St Michael's Church, Amberley Castle, the Wildbrooks and a village at the foot of the South Downs.",
      "image": f"{UP}/2016/05/amberley.jpg", "post": True},
     {"slug": "new-site-new-location", "file": "new-site-new-location", "nav": None,
-     "title": "New Site and New Location! - Two Farm Cottages",
-     "h1": "New Site and New Location!",
-     "desc": "Janet and Mike have moved their Amberley B&B from Stream Cottage to Two Farm Cottages, at the foot of the South Downs.",
+     "title": "Experience and History - Two Farm Cottages",
+     "h1": "Experience and History",
+     "desc": "Janet and Mike have been providing bed and breakfast for over 30 years. Relax and soak up the peace of their cosy cottage in Amberley, West Sussex.",
      "image": f"{UP}/2016/05/IMG_0351.jpg", "post": True},
     {"slug": "contact", "file": "contact", "nav": "Contact & Booking",
      "title": "Contact - Two Farm Cottages",
@@ -135,7 +135,7 @@ def schema():
         "numberOfRooms": 2,
         "petsAllowed": False,
         "priceRange": "£££",
-        "paymentAccepted": "Bank transfer (BACS), cheque, cash",
+        "paymentAccepted": "Bank transfer (BACS), cash",
         "amenityFeature": [
             {"@type": "LocationFeatureSpecification", "name": n, "value": True}
             for n in ["Free WiFi", "TV in room", "Tea and coffee making facilities",
@@ -247,7 +247,7 @@ def layout(p, body):
       <ul class="plain">
         <li><a href="/places-to-visit/">Places to Visit</a></li>
         <li><a href="/about-amberley/">About Amberley</a></li>
-        <li><a href="/new-site-new-location/">New Site and New Location</a></li>
+        <li><a href="/new-site-new-location/">Experience and History</a></li>
       </ul>
     </div>
   </div>
